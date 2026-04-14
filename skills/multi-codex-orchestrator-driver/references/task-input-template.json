@@ -1,0 +1,24 @@
+{
+  "repoPath": "F:/absolute/or/repo-relative/path/to/target-repo",
+  "goal": "Describe the engineering objective in one sentence.",
+  "acceptanceCriteria": [
+    "Describe the first observable success condition.",
+    "Describe the second observable success condition.",
+    "State that all repository tests pass after integration if that is required."
+  ],
+  "constraints": [
+    "Require module-aligned subtasks.",
+    "Require independently applicable patches.",
+    "Add repo-specific constraints here."
+  ],
+  "globalTestCommands": [
+    "npm test"
+  ],
+  "baseRef": "HEAD",
+  "maxWorkers": 2,
+  "maxRepairAttempts": 1,
+  "maxBlockedEscalations": 1,
+  "maxConflictResolutionAttempts": 1,
+  "managerReasoningEffort": "high",
+  "workerReasoningEffort": "medium"
+}

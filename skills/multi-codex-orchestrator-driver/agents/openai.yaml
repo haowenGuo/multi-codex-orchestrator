@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi Codex Orchestrator"
+  short_description: "Drive the repo-local multi-Codex orchestrator"
+  default_prompt: "Use $multi-codex-orchestrator-driver to operate, validate, resume, and extend the repository-local multi-agent coding system."
